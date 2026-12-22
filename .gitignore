@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+# Never commit a real log or watchlist.
+*.jsonl
+errors.log
+watchlist*.txt
+# Delivery file; safe to delete
+.afr-delivery.zip

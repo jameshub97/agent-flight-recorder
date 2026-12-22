@@ -1,0 +1,16 @@
+{
+  "name": "agent-flight-recorder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local, tamper-evident record of what your AI coding agent did, without recording file contents or your prompts. No dependencies, nothing sent anywhere.",
+  "license": "Apache-2.0",
+  "bin": {
+    "afr": "bin/afr.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
